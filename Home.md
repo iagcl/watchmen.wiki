@@ -11,7 +11,7 @@
 
 ***
 ## Our Problem...
-Currently we have many different teams using separate AWS accounts. So how do we make sure these teams are using AWS resources in a way that is compliant with our organisation's policies. AWS Config provides this service but custom rules and lambdas have to be deployed to each account. **Watchmen** solves this by centralising the lambda functions used by AWS config rules into a central AWS account so that they can be managed easily and efficiently using automation.
+Currently we have many different teams using separate AWS accounts. So how do we make sure these teams are using AWS resources in a way that is compliant with our organisation's policies. AWS Config provides this service but custom rules and lambdas have to be deployed to each account. **Watchmen** solves this by centralising the lambda functions used by AWS config rules into a single AWS account so that they can be managed easily and efficiently using automation.
 
 Essentially we deploy our **Watchmen** stack to a dedicated AWS account.
 We then get our other AWS accounts (**Citizens**) to deploy a Citizen stack which provides Watchmen with a role that will allow us to deploy and manage config rules in their account. These config rules will be pointing to lambdas in the Watchmen account. When the config rule is trigged, Watchmen will run the lambda but will assume another role in the Citizen account so that it reports on resources in the Citizen accounts.
