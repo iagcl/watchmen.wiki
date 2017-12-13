@@ -1,5 +1,5 @@
 # Watchmen
-### (AWS Account Compliance using centrally managed Config Rules)...
+### (AWS account compliance using centrally managed Config Rules)...
 
 ## Contents
 * Overview
