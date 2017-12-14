@@ -28,8 +28,8 @@ Watchmen is an AWS CloudFormation stack comprising of:
 
 ## Citizens...
 To enable the monitoring of a Citizen AWS account, we deploy a stack comprising of:
-* IAM roles that allow us to deploy config rules and query AWS Config for statuses of resources.
-* Config Rules that display in AWS Config whether resources are compliant or non-compliant.
+* **IAM roles** that allow us to deploy config rules and query AWS Config for statuses of resources.
+* **Config Rules** that display in AWS Config whether resources are compliant or non-compliant.
 
 ## AWS Config...
 Watchmen relies on AWS Config. For more information on how it works refer to: https://aws.amazon.com/config
